@@ -3,7 +3,9 @@
     "allow": [
       "Bash(DASHSCOPE_API_KEY=sk-dummy mvn test)",
       "Bash(DASHSCOPE_API_KEY=sk-dummy mvn test -Dtest=ApplicationTests)",
-      "Bash(DASHSCOPE_API_KEY=sk-dummy mvn test -Dtest=RetrievalServiceTest)"
+      "Bash(DASHSCOPE_API_KEY=sk-dummy mvn test -Dtest=RetrievalServiceTest)",
+      "Bash(DASHSCOPE_API_KEY=sk-dummy mvn spring-boot:run)",
+      "Bash(curl -s http://localhost:8080/api/documents)"
     ]
   }
 }

@@ -11,6 +11,16 @@ public class TextSplitter {
     private final int overlap;
 
     public TextSplitter(int maxSize, int overlap) {
+        if (maxSize <= 0) {
+            throw new IllegalArgumentException("maxSize must be positive, got: " + maxSize);
+        }
+        if (overlap < 0) {
+            throw new IllegalArgumentException("overlap must be non-negative, got: " + overlap);
+        }
+        if (overlap >= maxSize) {
+            throw new IllegalArgumentException(
+                    "overlap (" + overlap + ") must be smaller than maxSize (" + maxSize + ")");
+        }
         this.maxSize = maxSize;
         this.overlap = overlap;
     }

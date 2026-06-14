@@ -19,7 +19,7 @@ public class QueryController {
     public ResponseEntity<Map<String, String>> query(@RequestBody Map<String, String> body) {
         String question = body.get("question");
         if (question == null || question.isBlank()) {
-            return ResponseEntity.badRequest().body(Map.of("error", "question 不能为空"));
+            throw new IllegalArgumentException("question 不能为空");
         }
         String answer = retrievalService.query(question);
         return ResponseEntity.ok(Map.of("answer", answer));

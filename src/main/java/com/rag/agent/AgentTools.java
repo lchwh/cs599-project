@@ -32,7 +32,10 @@ public class AgentTools {
     public String calculator(String expression) {
         try {
             double result = evaluate(expression.replaceAll("\\s+", ""));
-            if (result == Math.floor(result) && !Double.isInfinite(result)) {
+            if (Double.isNaN(result) || Double.isInfinite(result)) {
+                return "计算错误: 结果无效（可能是除以零）。仅支持 + - * / 和括号。";
+            }
+            if (result == Math.floor(result)) {
                 return String.valueOf((long) result);
             }
             return String.valueOf(result);
