@@ -2,7 +2,8 @@
   "permissions": {
     "allow": [
       "Bash(DASHSCOPE_API_KEY=sk-dummy mvn test)",
-      "Bash(DASHSCOPE_API_KEY=sk-dummy mvn test -Dtest=ApplicationTests)"
+      "Bash(DASHSCOPE_API_KEY=sk-dummy mvn test -Dtest=ApplicationTests)",
+      "Bash(DASHSCOPE_API_KEY=sk-dummy mvn test -Dtest=RetrievalServiceTest)"
     ]
   }
 }
