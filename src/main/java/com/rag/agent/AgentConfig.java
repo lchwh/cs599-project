@@ -16,10 +16,12 @@ public class AgentConfig {
     }
 
     @Bean
-    public RagAgent ragAgent(OpenAiChatModel chatModel, ChatMemory chatMemory) {
+    public RagAgent ragAgent(OpenAiChatModel chatModel, ChatMemory chatMemory,
+                              AgentTools agentTools) {
         return AiServices.builder(RagAgent.class)
                 .chatLanguageModel(chatModel)
                 .chatMemory(chatMemory)
+                .tools(agentTools)
                 .build();
     }
 }
