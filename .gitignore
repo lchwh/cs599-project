@@ -1,11 +1,39 @@
+# === 编译输出 ===
 target/
 *.class
 *.jar
+*.war
 *.log
-.env
+
+# === IDE ===
+.idea/
+*.iml
+.vscode/
+
+# === Node.js ===
 node_modules/
 dist/
+
+# === Python ===
+venv/
+__pycache__/
+*.pyc
+
+# === 环境变量 / 密钥（禁止提交！）===
+.env
+.env.*
+*.local
+
+# === OS ===
+.DS_Store
+Thumbs.db
+
+# === 项目特定 ===
 .superpowers/
-*.iml
-.idea/
-.vscode/
+.workbuddy/          # WorkBuddy 工作区数据
+.claude/             # Claude 工作区数据
+
+# === 临时文件 ===
+*.tmp
+*.swp
+*.swo

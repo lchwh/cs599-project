@@ -1,0 +1,41 @@
+spring:
+  application:
+    name: enterprise-rag
+  servlet:
+    multipart:
+      max-file-size: 10MB
+      max-request-size: 10MB
+
+langchain4j:
+  openai:
+    api-key: ${DASHSCOPE_API_KEY}
+    base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    model-name: qwen-plus
+    temperature: 0.3
+    timeout: 60s
+    max-retries: 2
+    log-requests: true
+    log-responses: true
+  embedding:
+    api-key: ${DASHSCOPE_API_KEY}
+    base-url: https://dashscope.aliyuncs.com/compatible-mode/v1
+    model-name: text-embedding-v4
+
+# RAG 配置
+rag:
+  retrieval:
+    top-k: 15
+    max-segment-size: 200
+    segment-overlap: 50
+  memory:
+    max-messages: 10
+
+server:
+  port: 8080
+  tomcat:
+    max-http-form-post-size: 10MB
+
+logging:
+  level:
+    com.rag: DEBUG
+    dev.langchain4j: INFO

@@ -1,0 +1,52 @@
+[
+  {
+    "query": "什么是RAG技术？",
+    "relevantSegments": ["RAG（Retrieval-Augmented Generation"],
+    "documents": ["doc-rag.txt"]
+  },
+  {
+    "query": "数据库的ACID特性",
+    "relevantSegments": ["原子性", "一致性", "隔离性", "持久性"],
+    "documents": ["doc-db.txt"]
+  },
+  {
+    "query": "深度学习是什么？",
+    "relevantSegments": ["深度学习是机器学习的一个子领域"],
+    "documents": ["doc-ai.txt"]
+  },
+  {
+    "query": "RAG如何解决幻觉问题？",
+    "relevantSegments": ["有效解决了大语言模型的幻觉问题"],
+    "documents": ["doc-rag.txt"]
+  },
+  {
+    "query": "向量数据库有哪些？",
+    "relevantSegments": ["Chroma", "Pinecone", "Weaviate", "Milvus"],
+    "documents": ["doc-rag.txt"]
+  },
+  {
+    "query": "什么是机器学习？",
+    "relevantSegments": ["机器学习是人工智能的核心方法"],
+    "documents": ["doc-ai.txt"]
+  },
+  {
+    "query": "Redis是什么？",
+    "relevantSegments": ["高性能的内存键值数据库"],
+    "documents": ["doc-db.txt"]
+  },
+  {
+    "query": "大语言模型有哪些？",
+    "relevantSegments": ["GPT", "Claude"],
+    "documents": ["doc-ai.txt"]
+  },
+  {
+    "query": "数据库索引结构",
+    "relevantSegments": ["B+树", "哈希索引"],
+    "documents": ["doc-db.txt"]
+  },
+  {
+    "query": "文档分块策略对什么有影响？",
+    "relevantSegments": ["RAG性能"],
+    "documents": ["doc-rag.txt"]
+  }
+]
